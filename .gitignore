@@ -1,0 +1,5 @@
+*.exe
+*.o
+student_records
+credentials.txt
+students.txt
